@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Практикум Освобождение</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Animate.css для анимаций -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Первый экран -->
+<section class="screen screen-1 d-flex align-items-center">
+  <div class="container text-md-start text-center animate__animated animate__fadeInLeft">
+    <h1 class="display-4 fw-bold">Практикум “Освобождение”</h1>
+    <p class="lead mt-3">За 2 недели научись:</p>
+    <ul class="features list-unstyled mt-3">
+      <li class="mb-2">Останови прокручивание прошлых болезненных событий</li>
+      <li class="mb-2">Отпусти обиды, стыд, вину</li>
+      <li class="mb-2">Перестань застревать в повторяющихся ситуациях</li>
+      <li class="mb-2">Верни внимание и энергию в настоящее</li>
+    </ul>
+    <p class="small-text">Через систему самостоятельных практик, основанных на доказательной психологии</p>
+    <a href="#screen7" class="btn btn-primary btn-lg mt-3">Записаться на практикум</a>
+  </div>
+</section>
+
+<!-- Второй экран -->
+<section class="screen screen-2 py-5 bg-light">
+  <div class="container animate__animated animate__fadeInUp">
+    <h2 class="mb-3">Непрожитые события прошлого</h2>
+    <p>Они остаются в памяти, как незавершённые программы. Запускаются снова и снова — через мысли, эмоции, реакции. Забирают энергию, концентрацию и радость от жизни.</p>
+  </div>
+</section>
+
+<!-- Третий экран: Аккордеоны -->
+<section class="screen screen-3 py-5">
+  <div class="container animate__animated animate__fadeInUp">
+    <h2 class="mb-4">Как разные события прошлого влияют на настоящее</h2>
+    <div class="accordion" id="accordionExample">
+
+      <!-- Отношения -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+            Отношения
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+          <div class="accordion-body">
+            <strong>Измена:</strong> потеря доверия и ощущение небезопасности. <br>
+            <strong>Влияние:</strong> эмоциональная дистанция, утрата радости.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+            Карьера и финансы
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+          <div class="accordion-body">
+            <strong>Провал:</strong> чувство недостаточности, стыд, страх быть непринятым. <br>
+            <strong>Влияние:</strong> застой карьеры и дохода.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingThree">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+            Здоровье и безопасность
+          </button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+          <div class="accordion-body">
+            <strong>Физическая боль:</strong> ощущение уязвимости, страх потери контроля. <br>
+            <strong>Влияние:</strong> снижение энергии, тревожность.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Четвёртый экран -->
+<section class="screen screen-4 py-5 bg-light">
+  <div class="container animate__animated animate__fadeInUp">
+    <h2 class="mb-4">Почему мы снова переживаем то, что уже закончилось</h2>
+    <div class="row text-center">
+      <div class="col-md-3 mb-3"><div class="stage p-3 rounded shadow-sm hover-effect">Тело и психика живут будто опасность рядом</div></div>
+      <div class="col-md-3 mb-3"><div class="stage p-3 rounded shadow-sm hover-effect">Мысли возвращаются навязчиво</div></div>
+      <div class="col-md-3 mb-3"><div class="stage p-3 rounded shadow-sm hover-effect">Избегаем ситуаций, реагируем слишком остро</div></div>
+      <div class="col-md-3 mb-3"><div class="stage p-3 rounded shadow-sm hover-effect">Со временем это мешает жить осознанно</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Пятый экран -->
+<section class="screen screen-5 py-5">
+  <div class="container animate__animated animate__fadeInUp">
+    <h2 class="mb-4 text-center">Три шага внутреннему освобождению</h2>
+
+    <!-- Блок с картинкой и таймером -->
+    <div class="row align-items-center mb-4">
+      <div class="col-md-6 text-center mb-3 mb-md-0">
+        <img src="https://media.istockphoto.com/id/2209995226/vector/world-press-freedom-day-holiday-concept.jpg?s=612x612&w=0&k=20&c=f2fqY2hxC5370B9NylkH9JEnmNZ0jh5p5EqgS2vZBiE=" alt="Освобождение" class="img-fluid rounded shadow-sm">
+      </div>
+      <div class="col-md-6 text-center">
+        <div class="timer-block p-4 rounded shadow-sm bg-light hover-effect">
+          <h4>Время на странице:</h4>
+          <p id="page-timer" class="display-5 fw-bold">00:00:00</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row text-center">
+      <div class="col-md-4 mb-3"><div class="step p-4 rounded shadow-sm hover-effect"><h3>1. Осознать событие</h3></div></div>
+      <div class="col-md-4 mb-3"><div class="step p-4 rounded shadow-sm hover-effect"><h3>2. Активировать событие в памяти</h3></div></div>
+      <div class="col-md-4 mb-3"><div class="step p-4 rounded shadow-sm hover-effect"><h3>3. Завершить цикл путем переработки</h3></div></div>
+    </div>
+  </div>
+</section>
+<br>
+<br>
+<br>
+<!-- Шестой экран -->
+<section class="screen screen-6 py-5 bg-light">
+  <div class="container animate__animated animate__fadeInUp">
+    <h2 class="mb-4">Как выбрать свой путь к освобождению</h2>
+    <div class="row text-center">
+      <div class="col-md-4 mb-3"><div class="path p-4 rounded shadow-sm hover-effect bg-danger text-white">Психотерапия</div></div>
+      <div class="col-md-4 mb-3"><div class="path p-4 rounded shadow-sm hover-effect bg-success text-white">Самостоятельный поиск инструментов</div></div>
+      <div class="col-md-4 mb-3"><div class="path p-4 rounded shadow-sm hover-effect bg-primary text-white">Практикум “Освобождение”</div></div>
+    </div>
+  </div>
+</section>
+<br>
+<br>
+<br>
+<!-- Седьмой экран -->
+<section class="screen screen-7 py-5" id="screen7">
+  <div class="container animate__animated animate__fadeInUp">
+    <h2 class="mb-4 text-center">Что входит в практикум “Освобождение”</h2>
+    <div class="row text-center">
+      <div class="col-md-3 mb-3"><div class="program-item p-3 rounded shadow-sm hover-effect">🎥 Видео и материалы</div></div>
+      <div class="col-md-3 mb-3"><div class="program-item p-3 rounded shadow-sm hover-effect">📘 Гайд по выгрузке событий</div></div>
+      <div class="col-md-3 mb-3"><div class="program-item p-3 rounded shadow-sm hover-effect">🧘 Практика остановки эмоций</div></div>
+      <div class="col-md-3 mb-3"><div class="program-item p-3 rounded shadow-sm hover-effect">🧠 Гайд по переработке событий</div></div>
+    </div>
+    <div class="text-center mt-4">
+      <p class="h4">Цена: 4990 ₽</p>
+      <p>Ближайшая дата запуска - 1 декабря 2025</p>
+      <a href="https://t.me/volkovwell" class="btn btn-primary btn-lg">Подать заявку в Telegram</a>
+    </div>
+  </div>
+</section>
+
+<!-- Восьмой экран -->
+<section class="screen screen-8 py-5">
+  <div class="container animate__animated animate__fadeInUp text-center">
+    <h2 class="mb-3">Алексей Волков</h2>
+    <p>Коуч-консультант и исследователь в области психологии благополучия. 17 лет в управлении, переключился на психологию благополучия, помогает восстанавливать внутреннюю устойчивость и возвращать энергию к жизни.</p>
+  </div>
+</section>
+
+<!-- Подвал -->
+<footer class="bg-dark text-white py-3 text-center">
+  <p>Алексей Волков — @volkovwell</p>
+  <p><a href="#" class="text-white">Оферта</a> | <a href="#" class="text-white">Политика конфиденциальности</a></p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Скрипты -->
+<script src="script.js"></script>
+</body>
+</html>

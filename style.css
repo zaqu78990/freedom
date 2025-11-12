@@ -1,0 +1,54 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: #fff;
+  color: #333;
+}
+
+.screen-1 {
+  padding: 120px 0;
+  background: linear-gradient(to bottom right, #f9f9ff, #ffffff);
+}
+
+.features li::before {
+  content: "✔";
+  color: #4A3AFF;
+  margin-right: 10px;
+}
+
+.hover-effect {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-effect:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Аккордеон */
+.accordion-button {
+  background: #f3f3ff;
+}
+.accordion-button:not(.collapsed) {
+  background: #4A3AFF;
+  color: #fff;
+}
+
+.step, .stage, .path, .program-item {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.step:hover, .stage:hover, .path:hover, .program-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+.timer-block {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.timer-block:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Адаптивность */
+@media(max-width: 768px) {
+  .screen-1 .container { text-align: center !important; }
+}
